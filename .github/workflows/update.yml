@@ -2,9 +2,10 @@ name: Update yield curve
 
 on:
   schedule:
-    - cron: "17 8 * * 1"
+    - cron: "15 23 * * *"
+      timezone: "Europe/Rome"
   workflow_dispatch:
-
+  
 permissions:
   contents: write
 
